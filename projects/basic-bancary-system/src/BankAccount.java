@@ -1,0 +1,32 @@
+public class BankAccount {
+    private double balance;
+
+    public BankAccount(double amount) {
+        this.balance = amount;
+    }
+
+    @Override
+    public String toString(){
+        return "The current balance is :" + this.balance + "\n";
+
+    }
+    //getters//
+
+    public double getBalance(){
+        return balance;
+    }
+
+    //withdraw validation//
+    public boolean withdraw(double amount ){
+        if(getBalance() < amount){
+            return false;
+        }
+        if(amount <= 0){
+            return false;
+        }
+        this.balance = getBalance() - amount;
+        return true;
+
+    }
+
+}
