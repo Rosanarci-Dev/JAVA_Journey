@@ -1,6 +1,6 @@
 public class BankAccount {
     private double balance;
-    private double deposit;
+
 
     public BankAccount(double amount) {
         this.balance = amount;
@@ -18,9 +18,6 @@ public class BankAccount {
         return balance;
     }
 
-    public double getDeposit(){
-        return deposit;
-    }
     //withdraw validation//
     public boolean withdraw(double amount ){
         if(getBalance() < amount){
