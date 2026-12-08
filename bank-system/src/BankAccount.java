@@ -35,10 +35,7 @@ public class BankAccount {
     }
     //DEPOSIT//
     public boolean deposit(double amount){
-     if (getBalance() < amount){
-      return false;
-     }
-     else if( getBalance() <= 0){
+        if( amount <= 0){
          return false;
      }
      this.balance += amount;

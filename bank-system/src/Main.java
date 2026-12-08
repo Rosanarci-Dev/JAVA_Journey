@@ -8,11 +8,12 @@ public class Main {
 
         System.out.println("Enter withdraw amount :");
 
-        double withdrawValue = input.nextDouble();
+        double inputDouble = input.nextDouble();
+
 
 
         // Exit validation//
-        if(account.withdraw(withdrawValue)){
+        if(account.withdraw(inputDouble)){
             System.out.println( "Withdraw successful");
             System.out.println(account.toString());
         }
@@ -25,6 +26,16 @@ public class Main {
         }
 
         //DEPOSIT VALIDATION//
+        System.out.print("type the deposit quantity :");
+        double inputDeposit= input.nextDouble();
+        if(account.deposit(inputDeposit)){
+            System.out.print("deposit succeed :");
+            System.out.print("The current balance is :" + account.getBalance());
+        }
+        else{
+            System.out.print("deposit failed");
+        }
+
         input.close();
     }
 
